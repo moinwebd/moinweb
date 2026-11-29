@@ -490,7 +490,7 @@
           </div>
         </div>
 
-        <form id="contact-form" class="space-y-12" novalidate>
+        <form id="contact-form" action="https://moinuddin-contact.hey-mainuddin.workers.dev/" method="POST" class="space-y-12" novalidate>
           
           <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
             <div class="input-underline">
@@ -693,16 +693,26 @@
 
   <div id="page-transition" class="fixed inset-0 z-[90] bg-day-primary dark:bg-night-primary translate-y-full transition-transform duration-500 pointer-events-none"></div>
   
-  <!--Start of Tawk.to Script-->
+  <!--Start of Tawk.to Script (loads on first interaction, or after 10s)-->
   <script type="text/javascript">
-  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  /* Tawk.to loads on first interaction (or after 10s) — defers the chat JS (Phase 2 F3). */
   (function(){
-  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-  s1.async=true;
-  s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
-  s1.charset='UTF-8';
-  s1.setAttribute('crossorigin','*');
-  s0.parentNode.insertBefore(s1,s0);
+    var loaded=false;
+    function loadTawk(){
+      if(loaded) return; loaded=true;
+      window.Tawk_API=window.Tawk_API||{};
+      window.Tawk_LoadStart=new Date();
+      var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+      s1.async=true;
+      s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
+      s1.charset='UTF-8';
+      s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+    }
+    window.addEventListener('pointerdown', loadTawk, {once:true});
+    window.addEventListener('scroll', loadTawk, {once:true, passive:true});
+    window.addEventListener('keydown', loadTawk, {once:true});
+    setTimeout(loadTawk, 10000);
   })();
   </script>
   <!--End of Tawk.to Script-->

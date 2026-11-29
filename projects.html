@@ -95,7 +95,7 @@
                 "@type": "CreativeWork",
                 "name": "Durrani Law Firm — Legal Services & Local SEO Architecture",
                 "url": "https://durrani.law/",
-                "image": "https://moinweb.info/assets/images/durrani.webp",
+                "image": "https://moinweb.info/assets/images/durrani-site-showcase.webp",
                 "description": "Professional law firm website redesign, sitemap restructuring, and Local SEO optimization for legal consultation inquiries."
               }
             },
@@ -106,7 +106,7 @@
                 "@type": "CreativeWork",
                 "name": "মারকাযুন-নূর মাদ্রাসা | Markazun-Nur Madrasah — Educational Portal",
                 "url": "https://moinweb.info/projects.html#markazun-nur",
-                "image": "https://moinweb.info/assets/images/markazun-nur.webp",
+                "image": "https://moinweb.info/assets/images/markazun-nur-showcase.webp",
                 "description": "Modern bilingual (Bengali & English) Islamic educational institution website featuring online admission information, academic departments, and notice board."
               }
             },
@@ -578,7 +578,7 @@
           </article>
 
           <!-- Static SEO Fallback 03 -->
-          <article class="project-row group py-8 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center justify-between cursor-view gap-4 open-case-study-btn" data-id="03" data-img="assets/images/durrani.webp">
+          <article class="project-row group py-8 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center justify-between cursor-view gap-4 open-case-study-btn" data-id="03" data-img="assets/images/durrani-site-showcase.webp">
             <div class="flex items-baseline gap-6 md:gap-12">
               <span class="font-mono text-sm sm:text-lg font-bold text-day-accent dark:text-night-accent">03</span>
               <div>
@@ -597,7 +597,7 @@
           </article>
 
           <!-- Static SEO Fallback 04 -->
-          <article id="markazun-nur" class="project-row group py-8 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center justify-between cursor-view gap-4 open-case-study-btn" data-id="04" data-img="assets/images/markazun-nur.webp">
+          <article id="markazun-nur" class="project-row group py-8 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center justify-between cursor-view gap-4 open-case-study-btn" data-id="04" data-img="assets/images/markazun-nur-showcase.webp">
             <div class="flex items-baseline gap-6 md:gap-12">
               <span class="font-mono text-sm sm:text-lg font-bold text-day-accent dark:text-night-accent">04</span>
               <div>
@@ -971,16 +971,26 @@
 
   <div id="page-transition" class="fixed inset-0 z-[90] bg-day-primary dark:bg-night-primary translate-y-full transition-transform duration-500 pointer-events-none" aria-hidden="true"></div>
 
-  <!--Start of Tawk.to Script-->
+  <!--Start of Tawk.to Script (loads on first interaction, or after 10s)-->
   <script type="text/javascript">
-  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  /* Tawk.to loads on first interaction (or after 10s) — defers the chat JS (Phase 2 F3). */
   (function(){
-  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-  s1.async=true;
-  s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
-  s1.charset='UTF-8';
-  s1.setAttribute('crossorigin','*');
-  s0.parentNode.insertBefore(s1,s0);
+    var loaded=false;
+    function loadTawk(){
+      if(loaded) return; loaded=true;
+      window.Tawk_API=window.Tawk_API||{};
+      window.Tawk_LoadStart=new Date();
+      var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+      s1.async=true;
+      s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
+      s1.charset='UTF-8';
+      s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+    }
+    window.addEventListener('pointerdown', loadTawk, {once:true});
+    window.addEventListener('scroll', loadTawk, {once:true, passive:true});
+    window.addEventListener('keydown', loadTawk, {once:true});
+    setTimeout(loadTawk, 10000);
   })();
   </script>
   <!--End of Tawk.to Script-->
@@ -1034,7 +1044,7 @@
           subtitle: 'Legal Practice Website Redesign, Sitemap Architecture & Local SEO',
           category: 'LOCAL SEO • WORDPRESS • WEB DESIGN',
           year: '2026',
-          image: 'assets/images/durrani.webp',
+          image: 'assets/images/durrani-site-showcase.webp',
           overview: 'Built and optimized for Durrani Law (durrani.law), a legal practice specializing in immigration, personal injury, and defense representation. I executed a comprehensive website audit, restructured the XML sitemap and practice-area page hierarchy, refined the responsive UI, and implemented Local SEO strategies to capture high-intent legal inquiries.',
           contributions: [
             'Law Firm Website Design & Practice Area Structuring',
@@ -1052,7 +1062,7 @@
           subtitle: 'Bilingual Islamic Educational Institution Website & Online Admission Portal',
           category: 'WEB DESIGN • UI / UX • SEO',
           year: '2026',
-          image: 'assets/images/markazun-nur.webp',
+          image: 'assets/images/markazun-nur-showcase.webp',
           overview: 'A modern, accessible bilingual (Bengali & English) digital portal designed for মারকাযুন-নূর মাদ্রাসা (Markazun-Nur Madrasah). Engineered to help parents and students easily explore academic departments (Tahfizul Quran, Kitab, and Integrated General Education), check real-time notices, and complete online admission inquiries smoothly from any mobile device.',
           contributions: [
             'Bilingual (Bangla & English) UI / UX Design System',

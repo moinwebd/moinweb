@@ -678,19 +678,21 @@
         </p>
 
         <!-- Dynamic Form linked to Telegram Endpoint -->
-        <form id="contact-form" class="max-w-lg mx-auto space-y-4 text-left font-mono text-sm pt-6 reveal-item" novalidate>
-          <input type="text" id="input-name" placeholder="Your Name *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
+        <form id="contact-form" action="https://moinuddin-contact.hey-mainuddin.workers.dev/" method="POST" class="max-w-lg mx-auto space-y-4 text-left font-mono text-sm pt-6 reveal-item" novalidate>
+          <input type="text" id="input-name" name="name" placeholder="Your Name *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
-          <input type="email" id="input-email" placeholder="Email Address *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
+          <input type="email" id="input-email" name="email" placeholder="Email Address *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
-          <input type="text" id="input-city" placeholder="City / Service Area *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
+          <input type="text" id="input-city" name="city" placeholder="City / Service Area *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
-          <select id="input-business-type" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-secondary dark:text-night-secondary cursor-open">
+          <select id="input-business-type" name="business_type" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-secondary dark:text-night-secondary cursor-open">
             <option value="" disabled selected>Business Type *</option>
             <option value="Residential Electrician">Residential Electrician</option>
             <option value="Commercial Contractor">Commercial Contractor</option>
             <option value="Both">Both</option>
           </select>
+
+          <input type="hidden" name="project_type" value="Electrician Web Design Lead">
 
           <button type="submit" id="submit-btn" class="w-full py-4 bg-day-primary dark:bg-night-primary text-day-bg dark:text-night-bg font-bold uppercase tracking-widest hover:bg-day-accent dark:hover:bg-night-accent hover:text-white transition-colors cursor-send mt-2">
             <span>REQUEST FREE AUDIT →</span>
@@ -745,14 +747,24 @@
   <div id="page-transition" class="fixed inset-0 z-[90] bg-day-primary dark:bg-night-primary translate-y-full transition-transform duration-500 pointer-events-none" aria-hidden="true"></div>
   
   <script type="text/javascript">
-  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  /* Tawk.to loads on first interaction (or after 10s) — defers the chat JS (Phase 2 F3). */
   (function(){
-  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-  s1.async=true;
-  s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
-  s1.charset='UTF-8';
-  s1.setAttribute('crossorigin','*');
-  s0.parentNode.insertBefore(s1,s0);
+    var loaded=false;
+    function loadTawk(){
+      if(loaded) return; loaded=true;
+      window.Tawk_API=window.Tawk_API||{};
+      window.Tawk_LoadStart=new Date();
+      var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+      s1.async=true;
+      s1.src='https://embed.tawk.to/6ac8b64613925e34c233ee66/1k4g0g18m';
+      s1.charset='UTF-8';
+      s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+    }
+    window.addEventListener('pointerdown', loadTawk, {once:true});
+    window.addEventListener('scroll', loadTawk, {once:true, passive:true});
+    window.addEventListener('keydown', loadTawk, {once:true});
+    setTimeout(loadTawk, 10000);
   })();
   </script>
 
