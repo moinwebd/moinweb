@@ -599,7 +599,7 @@
       <div class="flex flex-col items-start">
         
         <!-- Breadcrumb / Eyebrow -->
-        <div class="flex items-center gap-3 mb-8 font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase">
+        <div class="flex items-center gap-3 mb-8 font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase reveal-item">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           <span>03 / SERVICES — FOR SMALL BUSINESSES IN THE US, UK, CANADA &amp; AUSTRALIA</span>
         </div>
@@ -608,21 +608,21 @@
 
         <!-- Massive Typography -->
         <h2 class="font-display font-black uppercase leading-[0.85] tracking-tighter text-[clamp(3.5rem,11vw,9.5rem)] text-white select-none text-balance" aria-hidden="true">
-          SMALL<br>
-          <span class="text-transparent" style="-webkit-text-stroke: 1.5px #FF5C35;">BUSINESS</span><br>
-          WEB DESIGN<span class="text-accent-red">.</span>
+          <span class="block clip-reveal">SMALL</span>
+          <span class="block text-transparent clip-reveal" style="-webkit-text-stroke: 1.5px #FF5C35; transition-delay: 120ms;">BUSINESS</span>
+          <span class="block clip-reveal" style="transition-delay: 240ms;">WEB DESIGN<span class="text-accent-red">.</span></span>
         </h2>
 
         <div class="w-full flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10 mt-10 md:mt-14">
           
           <!-- Intro Text -->
-          <p class="font-sans text-base md:text-lg text-gray-300 leading-relaxed max-w-2xl">
+          <p class="font-sans text-base md:text-lg text-gray-300 leading-relaxed max-w-2xl reveal-item" style="transition-delay: 150ms">
             Most small business websites are either pretty but invisible on Google, or visible but built to leak enquiries. As a freelance small business web designer, I build fast WordPress websites with Local SEO baked in — so customers searching near you find you first, trust you fast, and call.
           </p>
 
           <!-- CTA Group -->
-          <div class="flex flex-col gap-4 shrink-0 w-full sm:w-auto">
-            <a href="index.html#contact-cta" class="group flex items-center justify-between gap-4 bg-white text-black font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-accent-red hover:text-white transition-colors duration-300">
+          <div class="flex flex-col gap-4 shrink-0 w-full sm:w-auto reveal-item" style="transition-delay: 250ms">
+            <a href="contact.html" class="group flex items-center justify-between gap-4 bg-white text-black font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-accent-red hover:text-white transition-colors duration-300">
               <span>REQUEST A FREE WEBSITE AUDIT</span>
               <span class="group-hover:translate-x-1 transition-transform">→</span>
             </a>
@@ -635,8 +635,8 @@
         </div>
 
         <!-- Trust Bar -->
-        <div class="w-full border-t border-b border-gray-800 mt-16 md:mt-20 py-4 flex flex-wrap justify-start md:justify-between items-center gap-y-3 gap-x-6 font-mono text-[10px] md:text-[11px] tracking-widest text-gray-400 uppercase">
-          <span class="text-white">⭐⭐⭐⭐⭐ VERIFIED 5-STAR GOOGLE REVIEWS</span>
+        <div class="w-full border-t border-b border-gray-800 mt-16 md:mt-20 py-4 flex flex-wrap justify-start md:justify-between items-center gap-y-3 gap-x-6 font-mono text-[10px] md:text-[11px] tracking-widest text-gray-400 uppercase reveal-item" style="transition-delay: 350ms">
+          <span><span class="text-accent-red tracking-widest">★★★★★</span> <span class="text-white">VERIFIED 5-STAR GOOGLE REVIEWS</span></span>
           <span class="hidden md:inline text-gray-700">|</span>
           <span>100% WEBSITE &amp; DOMAIN OWNERSHIP</span>
           <span class="hidden md:inline text-gray-700">|</span>
@@ -650,7 +650,7 @@
     <!-- 2. LIVE PROJECT CASE STUDY: DURRANI LAW FIRM -->
     <section id="durrani-case-study" class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
       
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           02 // LIVE CLIENT PROJECT // DURRANI.LAW
@@ -661,7 +661,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         
         <!-- Project Visual -->
-        <div class="lg:col-span-7 relative group cursor-pointer overflow-hidden">
+        <div class="lg:col-span-7 relative group cursor-pointer overflow-hidden reveal-item">
           <div class="aspect-[16/10] overflow-hidden bg-[#12141A] border border-gray-800">
             <img src="assets/images/durrani.webp" alt="Durrani Law Firm website designed and built by MoinWeb — Wisconsin legal practice, WordPress and Local SEO" width="800" height="500" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]">
           </div>
@@ -671,7 +671,7 @@
         </div>
 
         <!-- Project Text -->
-        <div class="lg:col-span-5 flex flex-col gap-6 lg:pt-2">
+        <div class="lg:col-span-5 flex flex-col gap-6 lg:pt-2 reveal-item" style="transition-delay: 120ms">
           <h3 class="font-display font-black uppercase leading-[0.95] tracking-tight text-[clamp(1.8rem,3.5vw,3rem)] text-white">
             HOW WE BUILT DURRANI LAW A WEBSITE THAT BRINGS CASES
           </h3>
@@ -702,7 +702,7 @@
       </div>
 
       <!-- Secondary Visual -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mt-8 lg:mt-12 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mt-8 lg:mt-12 items-start reveal-item">
         <div class="lg:col-span-5 lg:col-start-8 relative group cursor-pointer overflow-hidden">
           <div class="aspect-[3/2] overflow-hidden bg-[#12141A] border border-gray-800">
             <img src="assets/images/durranitab.jpeg" alt="Durrani Law Firm website on tablet — responsive small business web design by MoinWeb" width="400" height="260" loading="lazy" decoding="async" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]">
@@ -724,7 +724,7 @@
 
     <!-- 3. THE SMALL BUSINESS CONVERSION GAP -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           03 // WHY MOST SMALL BUSINESS SITES FAIL
@@ -734,7 +734,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Card 1 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F]">
+        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item">
           <div class="font-mono text-accent-red text-xs mb-6">ERR_01</div>
           <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">PRETTY BUT INVISIBLE ON GOOGLE</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
@@ -742,7 +742,7 @@
           </p>
         </div>
         <!-- Card 2 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F]">
+        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 100ms">
           <div class="font-mono text-accent-red text-xs mb-6">ERR_02</div>
           <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">BUILT FOR DESKTOP, NOT FOR PHONES</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
@@ -750,7 +750,7 @@
           </p>
         </div>
         <!-- Card 3 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F]">
+        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 200ms">
           <div class="font-mono text-accent-red text-xs mb-6">ERR_03</div>
           <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">NO CLEAR NEXT STEP</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
@@ -762,7 +762,7 @@
 
     <!-- 4. WHAT YOUR WEBSITE INCLUDES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           04 // WHAT YOUR WEBSITE INCLUDES
@@ -772,38 +772,38 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-gray-800 border border-gray-800">
         <!-- Item 1 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">📱</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">01</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Mobile-First Design That Sells on a Phone</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Thumb-friendly layouts, tap-to-call buttons and fast loading on 4G — because that is where your customers actually find you.</p>
         </div>
         <!-- Item 2 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">⚡</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">02</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">WordPress You Can Actually Edit</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">An easy dashboard, no lock-in, and 100% file ownership. Update your services and prices yourself — no developer invoice for a text change.</p>
         </div>
         <!-- Item 3 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">📍</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">03</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Local SEO Built In From Day One</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Google Business Profile alignment, service-area pages and LocalBusiness schema — so nearby customers find you in Maps and local search.</p>
         </div>
         <!-- Item 4 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">🚀</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">04</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Speed &amp; Core Web Vitals Focus</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Clean code, optimized images and no bloated theme. Fast pages rank better — and convert the visitors they win.</p>
         </div>
         <!-- Item 5 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">⭐</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">05</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Trust Signals That Win the Call</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Reviews, real project photos, clear services and honest pricing — the proof a stranger needs before picking up the phone.</p>
         </div>
         <!-- Item 6 -->
-        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors">
-          <div class="text-2xl mb-4 text-accent-red">🎯</div>
+        <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
+          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">06</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Landing Pages for Your Best Services</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Dedicated pages for each service you want to rank for — so Google sends the right customer to the right page, not your homepage.</p>
         </div>
@@ -812,7 +812,7 @@
 
     <!-- 5. THE PROCESS -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           05 // HOW WE WORK — 4 STEPS
@@ -821,22 +821,22 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="border-t-2 border-accent-red pt-6">
+        <div class="border-t-2 border-accent-red pt-6 reveal-item">
           <div class="font-mono text-[11px] tracking-widest text-accent-red mb-3">STEP 01</div>
           <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">AUDIT</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">I review your current website, Google Business Profile and local competitors, then show you the fastest wins — free, before you spend anything.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6">
+        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 100ms">
           <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 02</div>
           <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">DESIGN</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">A mobile-first WordPress design around your services, prices and the calls you want — with your content, your photos, your voice.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6">
+        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 200ms">
           <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 03</div>
           <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">LAUNCH</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Every page tested, tracking and Search Console set up, then your site goes live. You keep 100% ownership of files and domain.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6">
+        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 300ms">
           <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 04</div>
           <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">LOCAL SEO</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Google Business Profile optimization, service-area pages, citations and schema — so nearby customers find you in Maps and local search.</p>
@@ -846,7 +846,7 @@
 
     <!-- 6. COMPARISON TABLE -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           06 // MOINWEB vs. TRADITIONAL AGENCY
@@ -854,7 +854,7 @@
         <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">THE DIFFERENCE</span>
       </div>
 
-      <div class="overflow-x-auto border border-gray-800">
+      <div class="overflow-x-auto border border-gray-800 reveal-item">
         <table class="w-full text-left border-collapse min-w-[640px]">
           <thead>
             <tr class="border-b border-gray-800 bg-[#0A0B0F]">
@@ -896,7 +896,7 @@
 
     <!-- 7. CLIENT REVIEWS -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           07 // WHAT CLIENTS SAY
@@ -906,7 +906,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <!-- Review 1 -->
-        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between">
+        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between reveal-item">
           <div>
             <div class="text-accent-red tracking-widest mb-6">★★★★★</div>
             <p class="font-sans text-base md:text-lg text-gray-200 leading-relaxed italic">
@@ -925,7 +925,7 @@
           </div>
         </div>
         <!-- Review 2 -->
-        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between">
+        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between reveal-item" style="transition-delay: 120ms">
           <div>
             <div class="text-accent-red tracking-widest mb-6">★★★★★</div>
             <p class="font-sans text-base md:text-lg text-gray-200 leading-relaxed italic">
@@ -948,7 +948,7 @@
 
     <!-- 8. PACKAGES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           08 // PACKAGES &amp; PRICING
@@ -956,13 +956,13 @@
         <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">FIXED PRICE • NO HIDDEN FEES</span>
       </div>
 
-      <p class="font-sans text-gray-300 leading-relaxed max-w-3xl mb-10">
+      <p class="font-sans text-gray-300 leading-relaxed max-w-3xl mb-10 reveal-item">
         Every project starts with a free audit and a written quote with a clear scope — no hourly surprises. Smaller fixes are billed at $25/hour. Every package includes launch support and a handover walkthrough, and ongoing website maintenance — updates, backups, small fixes and Local SEO check-ins — is available as a monthly care option; ask for a quote.
       </p>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
         <!-- Tier 1 -->
-        <div class="border border-gray-800 p-8 flex flex-col bg-[#08090C] hover:border-gray-600 transition-colors">
+        <div class="border border-gray-800 p-8 flex flex-col bg-[#08090C] hover:border-gray-600 transition-colors reveal-item">
           <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-4">LAUNCH // STARTER WEBSITE</div>
           <div class="font-display font-black text-4xl text-white mb-2">$200–$350</div>
           <p class="font-sans text-sm text-gray-400 mb-8">For new or small businesses needing a professional site that brings calls.</p>
@@ -973,10 +973,10 @@
             <li class="flex gap-3"><span class="text-accent-red">✓</span> Foundational on-page SEO &amp; schema</li>
             <li class="flex gap-3"><span class="text-accent-red">✓</span> 100% file &amp; domain ownership</li>
           </ul>
-          <a href="index.html#contact-cta" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">START LAUNCH PACKAGE →</a>
+          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">START LAUNCH PACKAGE →</a>
         </div>
         <!-- Tier 2 (Featured) -->
-        <div class="border border-accent-red p-8 flex flex-col bg-[#0F1016] relative">
+        <div class="border border-accent-red p-8 flex flex-col bg-[#0F1016] relative reveal-item" style="transition-delay: 100ms">
           <div class="absolute -top-3 left-8 bg-accent-red text-white font-mono text-[10px] tracking-widest px-3 py-1 uppercase">RECOMMENDED</div>
           <div class="font-mono text-[11px] tracking-widest text-accent-red mb-4">GROWTH // WEBSITE + LOCAL SEO</div>
           <div class="font-display font-black text-4xl text-white mb-2">$350–$550</div>
@@ -988,10 +988,10 @@
             <li class="flex gap-3"><span class="text-accent-red">✓</span> LocalBusiness &amp; FAQ schema</li>
             <li class="flex gap-3"><span class="text-accent-red">✓</span> Speed optimization + sitemap &amp; GSC setup</li>
           </ul>
-          <a href="index.html#contact-cta" class="block text-center bg-accent-red text-white font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-white hover:text-black transition-colors">CLAIM GROWTH PACKAGE →</a>
+          <a href="contact.html" class="block text-center bg-accent-red text-white font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-white hover:text-black transition-colors">CLAIM GROWTH PACKAGE →</a>
         </div>
         <!-- Tier 3 -->
-        <div class="border border-gray-800 p-8 flex flex-col bg-[#08090C] hover:border-gray-600 transition-colors">
+        <div class="border border-gray-800 p-8 flex flex-col bg-[#08090C] hover:border-gray-600 transition-colors reveal-item" style="transition-delay: 200ms">
           <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-4">AUTHORITY // REDESIGN + ONGOING SEO</div>
           <div class="font-display font-black text-4xl text-white mb-2">CUSTOM QUOTE</div>
           <p class="font-sans text-sm text-gray-400 mb-8">For established businesses needing a full redesign and steady local growth.</p>
@@ -1002,85 +1002,87 @@
             <li class="flex gap-3"><span class="text-accent-red">✓</span> Custom integrations (booking, payments)</li>
             <li class="flex gap-3"><span class="text-accent-red">✓</span> Priority support</li>
           </ul>
-          <a href="index.html#contact-cta" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">REQUEST CUSTOM PROPOSAL →</a>
+          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">REQUEST CUSTOM PROPOSAL →</a>
         </div>
       </div>
     </section>
 
     <!-- 9. FAQ -->
-    <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
-          09 // FREQUENTLY ASKED QUESTIONS
-        </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">STRAIGHT ANSWERS</span>
-      </div>
+    <section class="relative z-10 mt-24 md:mt-36 bg-[#F5EFE3] py-16 md:py-20">
+      <div class="px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto">
+        <div class="flex flex-col items-center text-center border-b border-[#D9CFBB] pb-4 mb-10 md:mb-14 reveal-item">
+          <h2 class="font-mono text-[11px] tracking-[0.25em] text-[#08090C] uppercase flex items-center gap-3">
+            <span class="w-8 h-[1px] bg-accent-red"></span>
+            09 // FREQUENTLY ASKED QUESTIONS
+          </h2>
+          <span class="font-mono text-[10px] tracking-widest text-[#6E6759] mt-3">STRAIGHT ANSWERS</span>
+        </div>
 
-      <div class="max-w-4xl space-y-4">
-        <details class="border border-gray-800 bg-[#0A0B0F] group">
-          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-white list-none flex justify-between items-center gap-4">
+      <div class="max-w-4xl mx-auto space-y-4">
+        <details class="border border-[#D9CFBB] bg-[#FFFDF7] group reveal-item">
+          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-[#08090C] list-none flex justify-between items-center gap-4">
             How much does small business web design cost?
             <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-gray-400 leading-relaxed">Freelance website designer prices for small business projects typically range from $200 to $700, depending on page count, WordPress or custom design and Local SEO needs. You get a written quote with a clear scope before any work starts — no hourly surprises. My hourly rate for smaller fixes is $25/hour.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-[#3A3A3A] leading-relaxed">Freelance website designer prices for small business projects typically range from $200 to $700, depending on page count, WordPress or custom design and Local SEO needs. You get a written quote with a clear scope before any work starts — no hourly surprises. My hourly rate for smaller fixes is $25/hour.</p>
         </details>
-        <details class="border border-gray-800 bg-[#0A0B0F] group">
-          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-white list-none flex justify-between items-center gap-4">
+        <details class="border border-[#D9CFBB] bg-[#FFFDF7] group reveal-item" style="transition-delay: 80ms">
+          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-[#08090C] list-none flex justify-between items-center gap-4">
             Have you built websites for real small businesses?
             <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-gray-400 leading-relaxed">Yes. You can inspect live work for Durrani Law Firm (<a href="https://durrani.law/" target="_blank" rel="noopener" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">durrani.law</a>), the Chaplain Hamburger digital library (<a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">chaplainhamburger.com</a>), and the RentGlob rental platform (<a href="https://rentglob.com/" target="_blank" rel="noopener" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">rentglob.com</a>) — all linked from the <a href="projects.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">MoinWeb projects page</a>.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-[#3A3A3A] leading-relaxed">Yes. You can inspect live work for Durrani Law Firm (<a href="https://durrani.law/" target="_blank" rel="noopener" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">durrani.law</a>), the Chaplain Hamburger digital library (<a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">chaplainhamburger.com</a>), and the RentGlob rental platform (<a href="https://rentglob.com/" target="_blank" rel="noopener" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">rentglob.com</a>) — all linked from the <a href="projects.html" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">MoinWeb projects page</a>.</p>
         </details>
-        <details class="border border-gray-800 bg-[#0A0B0F] group">
-          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-white list-none flex justify-between items-center gap-4">
+        <details class="border border-[#D9CFBB] bg-[#FFFDF7] group reveal-item" style="transition-delay: 160ms">
+          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-[#08090C] list-none flex justify-between items-center gap-4">
             Do you build on WordPress?
             <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-gray-400 leading-relaxed">Yes. I build WordPress websites that are fast, mobile-friendly and easy for you to edit, and you keep full ownership of all files. If you need something WordPress cannot do out of the box, I build it as a custom plugin — see my <a href="wordpress-plugin-development.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">custom WordPress plugin development services</a>.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-[#3A3A3A] leading-relaxed">Yes. I build WordPress websites that are fast, mobile-friendly and easy for you to edit, and you keep full ownership of all files. If you need something WordPress cannot do out of the box, I build it as a custom plugin — see my <a href="wordpress-plugin-development.html" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">custom WordPress plugin development services</a>.</p>
         </details>
-        <details class="border border-gray-800 bg-[#0A0B0F] group">
-          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-white list-none flex justify-between items-center gap-4">
+        <details class="border border-[#D9CFBB] bg-[#FFFDF7] group reveal-item" style="transition-delay: 240ms">
+          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-[#08090C] list-none flex justify-between items-center gap-4">
             What kinds of small businesses do you work with?
             <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-gray-400 leading-relaxed">Plumbers, electricians, law firms, dentists, cleaners, salons, restaurants, real estate agents and local shops — any service business that lives on calls, bookings and reviews in the US, UK, Canada and Australia. Dedicated pages for two trades: <a href="plumber-web-design.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">plumber web design</a> and <a href="electrician-web-design.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">electrician web design</a>.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-[#3A3A3A] leading-relaxed">Plumbers, electricians, law firms, dentists, cleaners, salons, restaurants, real estate agents and local shops — any service business that lives on calls, bookings and reviews in the US, UK, Canada and Australia. Dedicated pages for two trades: <a href="plumber-web-design.html" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">plumber web design</a> and <a href="electrician-web-design.html" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">electrician web design</a>.</p>
         </details>
-        <details class="border border-gray-800 bg-[#0A0B0F] group">
-          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-white list-none flex justify-between items-center gap-4">
+        <details class="border border-[#D9CFBB] bg-[#FFFDF7] group reveal-item" style="transition-delay: 320ms">
+          <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-[#08090C] list-none flex justify-between items-center gap-4">
             Will my website rank on Google Maps?
             <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-gray-400 leading-relaxed">Every project includes foundational Local SEO: Google Business Profile optimization, service-area pages and LocalBusiness schema. Most local businesses see early movement in Google Maps and local search within 4 to 8 weeks, with steadier gains over 3 to 6 months. No one can guarantee a number one position, but these are the steps that move rankings. For a full checklist, see the <a href="blog/local-seo-checklist-small-businesses.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">local SEO checklist for small businesses</a>.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-[#3A3A3A] leading-relaxed">Every project includes foundational Local SEO: Google Business Profile optimization, service-area pages and LocalBusiness schema. Most local businesses see early movement in Google Maps and local search within 4 to 8 weeks, with steadier gains over 3 to 6 months. No one can guarantee a number one position, but these are the steps that move rankings. For a full checklist, see the <a href="blog/local-seo-checklist-small-businesses.html" class="text-[#08090C] underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">local SEO checklist for small businesses</a>.</p>
         </details>
+      </div>
       </div>
     </section>
 
     <!-- 10. RELATED GUIDES & SERVICES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14">
+      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
         <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
           <span class="w-8 h-[1px] bg-accent-red"></span>
           10 // RELATED GUIDES &amp; SERVICES
         </h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-gray-800 border border-gray-800">
-        <a href="blog/local-seo-checklist-small-businesses.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors">
+        <a href="blog/local-seo-checklist-small-businesses.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item">
           <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">GUIDE</span>
           <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Local SEO Checklist for Small Businesses →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">The exact local SEO steps behind every small business website I build.</p>
         </a>
-        <a href="blog/freelance-website-designer-prices.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors">
+        <a href="blog/freelance-website-designer-prices.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
           <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">GUIDE</span>
           <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Freelance Website Designer Prices (2026) →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">What a small business website actually costs — and what the price includes.</p>
         </a>
-        <a href="wordpress-plugin-development.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors">
+        <a href="wordpress-plugin-development.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
           <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">SERVICE</span>
           <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Custom WordPress Plugin Development →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">When your site needs a feature no off-the-shelf plugin offers — built for you, owned by you.</p>
         </a>
-        <a href="plumber-web-design.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors">
+        <a href="plumber-web-design.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 240ms">
           <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">SERVICE</span>
           <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Plumber Web Design →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">Emergency-call websites for plumbing businesses — built to win the phone call.</p>
@@ -1090,7 +1092,7 @@
 
     <!-- 11. FINAL CTA -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="relative bg-[#FF5C35] text-white px-6 md:px-12 py-16 md:py-24 overflow-hidden">
+      <div class="relative bg-[#FF5C35] text-white px-6 md:px-12 py-16 md:py-24 overflow-hidden reveal-item">
         <div class="absolute top-0 right-0 font-display font-black text-[12rem] leading-none text-white/10 select-none hidden lg:block" aria-hidden="true">MOINWEB</div>
         <div class="relative z-10 max-w-3xl">
           <h2 class="font-mono text-[11px] tracking-[0.25em] text-white/80 uppercase mb-6">READY TO TURN SEARCHES INTO CALLS?</h2>
@@ -1101,7 +1103,7 @@
             Request a free audit of your current website — or get an itemized fixed-price proposal for a new build. No obligation, no jargon.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 mt-10">
-            <a href="index.html#contact-cta" class="bg-black text-white font-display font-bold text-sm tracking-wider px-8 py-4 uppercase text-center hover:bg-white hover:text-black transition-colors">REQUEST YOUR FREE WEBSITE AUDIT →</a>
+            <a href="contact.html" class="bg-black text-white font-display font-bold text-sm tracking-wider px-8 py-4 uppercase text-center hover:bg-white hover:text-black transition-colors">REQUEST YOUR FREE WEBSITE AUDIT →</a>
             <a href="projects.html" class="border border-white/50 text-white font-display font-bold text-sm tracking-wider px-8 py-4 uppercase text-center hover:bg-white hover:text-black transition-colors">VIEW LIVE PORTFOLIO →</a>
           </div>
         </div>
@@ -1134,7 +1136,6 @@
       <div class="text-[10px] tracking-widest uppercase">
         &copy; 2026 MOINWEB. ALL RIGHTS RESERVED.
       </div>
-    </div>
   </footer>
   <div id="page-transition" class="fixed inset-0 z-[90] bg-day-primary dark:bg-night-primary translate-y-full transition-transform duration-500 pointer-events-none" aria-hidden="true"></div>
   
