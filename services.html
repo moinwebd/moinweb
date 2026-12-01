@@ -252,9 +252,9 @@
     }
     
     .service-explorer-container:hover .service-node {
-      opacity: 0.3;
-      filter: blur(2px);
-      transform: scale(0.98);
+      opacity: 0.65;
+      filter: none;
+      transform: scale(0.99);
     }
 
     .service-explorer-container:hover .service-node:hover {
@@ -314,28 +314,28 @@
 
   <div id="cursor-dot"><span id="cursor-text"></span></div>
 
-  <header class="fixed top-0 left-0 w-full z-50 p-6 md:p-10 flex justify-between items-center mix-blend-difference">
-    <a href="index.html" class="font-mono text-xs font-bold tracking-widest text-white hover:text-day-accent dark:hover:text-night-accent transition-colors duration-300 cursor-open">
+  <header class="fixed top-0 left-0 w-full z-50 p-6 md:p-10 flex justify-between items-center bg-day-bg/90 dark:bg-night-bg/90 backdrop-blur-md">
+    <a href="index.html" class="font-mono text-xs font-bold tracking-widest text-day-primary dark:text-night-primary hover:text-day-accent dark:hover:text-night-accent transition-colors duration-300 cursor-open">
       MOINWEB
     </a>
 
-    <div class="hidden sm:flex items-center gap-2 px-3 py-1 border border-white/20 rounded-full text-[10px] font-mono tracking-widest uppercase text-white/80 backdrop-blur-md">
+    <div class="hidden sm:flex items-center gap-2 px-3 py-1 border border-day-border dark:border-white/20 rounded-full text-[10px] font-mono tracking-widest uppercase text-day-secondary dark:text-white/80 backdrop-blur-md">
       <span>03 / SERVICES</span>
     </div>
 
     <div class="flex items-center gap-4">
-      <a href="tel:+8801775864306" aria-label="Call MoinWeb on +8801775864306" class="hidden lg:inline-flex items-center gap-2 cursor-pointer border border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span class="text-[10px] font-mono uppercase tracking-widest text-white">CALL +8801775864306</span>
+      <a href="tel:+8801775864306" aria-label="Call MoinWeb on +8801775864306" class="hidden lg:inline-flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">CALL +8801775864306</span>
       </a>
-      <button id="theme-toggle" aria-label="Toggle Theme" class="flex items-center gap-2 cursor-pointer border border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span class="text-[10px] font-mono uppercase tracking-widest text-white">MODE</span>
-        <div class="w-2.5 h-2.5 rounded-full border border-white flex items-center justify-center p-0.5">
-          <div id="theme-dot" class="w-full h-full bg-white rounded-full transition-transform duration-300"></div>
+      <button id="theme-toggle" aria-label="Toggle Theme" class="flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">MODE</span>
+        <div class="w-2.5 h-2.5 rounded-full border border-day-primary dark:border-white flex items-center justify-center p-0.5">
+          <div id="theme-dot" class="w-full h-full bg-day-primary dark:bg-white rounded-full transition-transform duration-300"></div>
         </div>
       </button>
 
-      <button id="menu-toggle" aria-label="Toggle Navigation Menu" class="flex items-center gap-2 cursor-pointer border border-white/20 px-4 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span id="menu-text" class="text-[10px] font-mono uppercase tracking-widest text-white">MENU</span>
+      <button id="menu-toggle" aria-label="Toggle Navigation Menu" class="flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-4 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span id="menu-text" class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">MENU</span>
         <span class="w-2 h-2 rounded-full bg-day-accent dark:bg-night-accent"></span>
       </button>
     </div>
@@ -1060,6 +1060,15 @@
       if (typeof IntersectionObserver === 'undefined') {
         revealItems.forEach(item => item.classList.add('revealed'));
       } else {
+        // Reveal above-the-fold items immediately on load, so the
+        // hero H1 is visible after load in both themes; the 1500ms
+        // pass below stays as a backup for anything missed.
+        revealItems.forEach(item => {
+          if (!item.classList.contains('revealed')) {
+            const rect = item.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) item.classList.add('revealed');
+          }
+        });
         setTimeout(() => {
           revealItems.forEach(item => {
             if (!item.classList.contains('revealed')) {

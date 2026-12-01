@@ -491,28 +491,28 @@
   <div id="cursor-dot"><span id="cursor-text"></span></div>
 
   <!-- Consistent Site Header -->
-  <header class="fixed top-0 left-0 w-full z-50 p-6 md:p-10 flex justify-between items-center mix-blend-difference">
-    <a href="index.html" class="font-mono text-xs font-bold tracking-widest text-white hover:text-day-accent dark:hover:text-night-accent transition-colors duration-300 cursor-open">
+  <header class="fixed top-0 left-0 w-full z-50 p-6 md:p-10 flex justify-between items-center bg-day-bg/90 dark:bg-night-bg/90 backdrop-blur-md">
+    <a href="index.html" class="font-mono text-xs font-bold tracking-widest text-day-primary dark:text-night-primary hover:text-day-accent dark:hover:text-night-accent transition-colors duration-300 cursor-open">
       MOINWEB
     </a>
 
-    <div class="hidden sm:flex items-center gap-2 px-3 py-1 border border-white/20 rounded-full text-[10px] font-mono tracking-widest uppercase text-white/80 backdrop-blur-md">
+    <div class="hidden sm:flex items-center gap-2 px-3 py-1 border border-day-border dark:border-white/20 rounded-full text-[10px] font-mono tracking-widest uppercase text-day-secondary dark:text-white/80 backdrop-blur-md">
       <span>03 / WORDPRESS PLUGIN DEVELOPMENT</span>
     </div>
 
     <div class="flex items-center gap-4">
-      <a href="tel:+8801775864306" aria-label="Call MoinWeb on +8801775864306" class="hidden lg:inline-flex items-center gap-2 cursor-pointer border border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span class="text-[10px] font-mono uppercase tracking-widest text-white">CALL +8801775864306</span>
+      <a href="tel:+8801775864306" aria-label="Call MoinWeb on +8801775864306" class="hidden lg:inline-flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">CALL +8801775864306</span>
       </a>
-      <button id="theme-toggle" aria-label="Toggle Theme" class="flex items-center gap-2 cursor-pointer border border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span class="text-[10px] font-mono uppercase tracking-widest text-white">MODE</span>
-        <div class="w-2.5 h-2.5 rounded-full border border-white flex items-center justify-center p-0.5">
-          <div id="theme-dot" class="w-full h-full bg-white rounded-full transition-transform duration-300"></div>
+      <button id="theme-toggle" aria-label="Toggle Theme" class="flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-3 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">MODE</span>
+        <div class="w-2.5 h-2.5 rounded-full border border-day-primary dark:border-white flex items-center justify-center p-0.5">
+          <div id="theme-dot" class="w-full h-full bg-day-primary dark:bg-white rounded-full transition-transform duration-300"></div>
         </div>
       </button>
 
-      <button id="menu-toggle" aria-label="Toggle Navigation Menu" class="flex items-center gap-2 cursor-pointer border border-white/20 px-4 py-1.5 rounded-full backdrop-blur-md hover:border-white transition-all duration-300">
-        <span id="menu-text" class="text-[10px] font-mono uppercase tracking-widest text-white">MENU</span>
+      <button id="menu-toggle" aria-label="Toggle Navigation Menu" class="flex items-center gap-2 cursor-pointer border border-day-border dark:border-white/20 px-4 py-1.5 rounded-full backdrop-blur-md hover:border-day-primary dark:hover:border-white transition-all duration-300">
+        <span id="menu-text" class="text-[10px] font-mono uppercase tracking-widest text-day-primary dark:text-night-primary">MENU</span>
         <span class="w-2 h-2 rounded-full bg-day-accent dark:bg-night-accent"></span>
       </button>
     </div>
@@ -582,13 +582,13 @@
   <main id="composition-wrapper" class="relative w-full min-h-screen viewport-canvas bg-grid-pattern pt-28 pb-16">
 
     <!-- Background Spatial Elements -->
-    <div class="absolute top-24 left-4 lg:left-12 z-0 font-mono text-[10px] tracking-[0.2em] text-gray-700 hidden md:block">
+    <div class="absolute top-24 left-4 lg:left-12 z-0 font-mono text-[10px] tracking-[0.2em] text-day-secondary dark:text-night-secondary hidden md:block">
       <p>+ FOCUS // WORDPRESS_PLUGINS</p>
-      <p class="mt-1 text-accent-red">+ SERVICES // CUSTOM_DEVELOPMENT</p>
+      <p class="mt-1 text-day-accent dark:text-night-accent">+ SERVICES // CUSTOM_DEVELOPMENT</p>
     </div>
-    <div class="absolute top-24 right-4 lg:right-12 z-0 font-mono text-[10px] tracking-[0.2em] text-gray-700 hidden md:block text-right">
+    <div class="absolute top-24 right-4 lg:right-12 z-0 font-mono text-[10px] tracking-[0.2em] text-day-secondary dark:text-night-secondary hidden md:block text-right">
       <p>[WORDPRESS • PHP • CUSTOM CODE]</p>
-      <p class="mt-1 text-accent-red">[100% CODE OWNERSHIP]</p>
+      <p class="mt-1 text-day-accent dark:text-night-accent">[100% CODE OWNERSHIP]</p>
     </div>
 
     <!-- 1. HERO SECTION -->
@@ -596,34 +596,34 @@
       <div class="flex flex-col items-start">
         
         <!-- Breadcrumb / Eyebrow -->
-        <div class="flex items-center gap-3 mb-8 font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase reveal-item">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+        <div class="flex items-center gap-3 mb-8 font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase reveal-item">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           <span>03 / SERVICES — CUSTOM WORDPRESS DEVELOPMENT FOR THE US, UK, CANADA &amp; AUSTRALIA</span>
         </div>
 
         <h1 class="sr-only">Custom WordPress Plugin Development — Purpose-Built Plugins, Integrations &amp; Fixes by MoinWeb: </h1>
 
         <!-- Massive Typography -->
-        <h2 class="font-display font-black uppercase leading-[0.85] tracking-tighter text-[clamp(3.5rem,11vw,9.5rem)] text-white select-none text-balance" aria-hidden="true">
+        <h2 class="font-display font-black uppercase leading-[0.85] tracking-tighter text-[clamp(3.5rem,11vw,9.5rem)] text-day-primary dark:text-night-primary select-none text-balance" aria-hidden="true">
           <span class="block clip-reveal">WORDPRESS</span>
           <span class="block text-transparent clip-reveal" style="-webkit-text-stroke: 1.5px #FF5C35; transition-delay: 120ms;">PLUGIN</span>
-          <span class="block clip-reveal" style="transition-delay: 240ms;">DEVELOPMENT<span class="text-accent-red">.</span></span>
+          <span class="block clip-reveal" style="transition-delay: 240ms;">DEVELOPMENT<span class="text-day-accent dark:text-night-accent">.</span></span>
         </h2>
 
         <div class="w-full flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10 mt-10 md:mt-14">
           
           <!-- Intro Text -->
-          <p class="font-sans text-base md:text-lg text-gray-300 leading-relaxed max-w-2xl reveal-item" style="transition-delay: 150ms">
+          <p class="font-sans text-base md:text-lg text-day-secondary dark:text-night-secondary leading-relaxed max-w-2xl reveal-item" style="transition-delay: 150ms">
             When no off-the-shelf plugin does what your business needs, I build it. As a WordPress website development company of one — a specialist developer, not a big agency — I create purpose-built plugins, custom features and integrations for small business websites in the US, UK, Canada and Australia, with clean code you fully own.
           </p>
 
           <!-- CTA Group -->
           <div class="flex flex-col gap-4 shrink-0 w-full sm:w-auto reveal-item" style="transition-delay: 250ms">
-            <a href="contact.html" class="group flex items-center justify-between gap-4 bg-white text-black font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-accent-red hover:text-white transition-colors duration-300">
+            <a href="contact.html" class="group flex items-center justify-between gap-4 bg-white text-black font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-day-accent dark:hover:bg-night-accent hover:text-white transition-colors duration-300">
               <span>REQUEST A FREE PLUGIN CONSULT</span>
               <span class="group-hover:translate-x-1 transition-transform">→</span>
             </a>
-            <a href="#chaplain-case-study" class="group flex items-center justify-between gap-4 border border-gray-700 text-white font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:border-accent-red hover:text-accent-red transition-colors duration-300">
+            <a href="#chaplain-case-study" class="group flex items-center justify-between gap-4 border border-day-border dark:border-gray-700 text-day-primary dark:text-night-primary font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:border-day-accent dark:hover:border-night-accent hover:text-day-accent dark:hover:text-night-accent transition-colors duration-300">
               <span>SEE A LIVE CUSTOM WORDPRESS BUILD</span>
               <span class="group-hover:translate-y-1 transition-transform">↓</span>
             </a>
@@ -632,14 +632,14 @@
         </div>
 
         <!-- Trust Bar -->
-        <div class="w-full border-t border-b border-gray-800 mt-16 md:mt-20 py-4 flex flex-wrap justify-start md:justify-between items-center gap-y-3 gap-x-6 font-mono text-[10px] md:text-[11px] tracking-widest text-gray-400 uppercase reveal-item" style="transition-delay: 350ms">
-          <span><span class="text-accent-red tracking-widest">★★★★★</span> <span class="text-white">VERIFIED 5-STAR GOOGLE REVIEWS</span></span>
-          <span class="hidden md:inline text-gray-700">|</span>
+        <div class="w-full border-t border-b border-day-border dark:border-gray-800 mt-16 md:mt-20 py-4 flex flex-wrap justify-start md:justify-between items-center gap-y-3 gap-x-6 font-mono text-[10px] md:text-[11px] tracking-widest text-day-secondary dark:text-night-secondary uppercase reveal-item" style="transition-delay: 350ms">
+          <span><span class="text-day-accent dark:text-night-accent tracking-widest">★★★★★</span> <span class="text-day-primary dark:text-night-primary">VERIFIED 5-STAR GOOGLE REVIEWS</span></span>
+          <span class="hidden md:inline text-day-border dark:text-gray-700">|</span>
           <span>100% CODE &amp; PLUGIN OWNERSHIP</span>
-          <span class="hidden md:inline text-gray-700">|</span>
+          <span class="hidden md:inline text-day-border dark:text-gray-700">|</span>
           <span>$200–$700 FLAT PROJECT PRICING</span>
-          <span class="hidden md:inline text-gray-700">|</span>
-          <span class="text-accent-red">● FREE AUDIT BEFORE YOU SPEND ANYTHING</span>
+          <span class="hidden md:inline text-day-border dark:text-gray-700">|</span>
+          <span class="text-day-accent dark:text-night-accent">● FREE AUDIT BEFORE YOU SPEND ANYTHING</span>
         </div>
       </div>
     </section>
@@ -647,12 +647,12 @@
     <!-- 2. LIVE PROJECT CASE STUDY: CHAPLAIN HAMBURGER -->
     <section id="chaplain-case-study" class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
       
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           02 // LIVE CLIENT PROJECT // CHAPLAINHAMBURGER.COM
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">WORDPRESS • CUSTOM FEATURES • DIGITAL LIBRARY</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">WORDPRESS • CUSTOM FEATURES • DIGITAL LIBRARY</span>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
@@ -669,29 +669,29 @@
 
         <!-- Project Text -->
         <div class="lg:col-span-5 flex flex-col gap-6 lg:pt-2 reveal-item" style="transition-delay: 120ms">
-          <h3 class="font-display font-black uppercase leading-[0.95] tracking-tight text-[clamp(1.8rem,3.5vw,3rem)] text-white">
+          <h3 class="font-display font-black uppercase leading-[0.95] tracking-tight text-[clamp(1.8rem,3.5vw,3rem)] text-day-primary dark:text-night-primary">
             A DIGITAL LIBRARY WORDPRESS COULDN'T DO OUT OF THE BOX
           </h3>
-          <p class="font-sans text-gray-300 leading-relaxed">
+          <p class="font-sans text-day-secondary dark:text-night-secondary leading-relaxed">
             Chaplain Hamburger needed more than a theme: a calm, distraction-free multi-chapter digital library and audio-visual platform on WordPress. No ready-made plugin matched the brief — so I built the custom functionality around the content: sacred text readers, chapter structure and fast, responsive typography.
           </p>
           
-          <ul class="space-y-4 font-sans text-sm text-gray-300">
+          <ul class="space-y-4 font-sans text-sm text-day-secondary dark:text-night-secondary">
             <li class="flex gap-3">
-              <span class="text-accent-red font-mono">→</span>
-              <span><strong class="text-white">Custom sacred-text readers:</strong> multi-chapter reading experience built for the content, not forced into a generic layout.</span>
+              <span class="text-day-accent dark:text-night-accent font-mono">→</span>
+              <span><strong class="text-day-primary dark:text-night-primary">Custom sacred-text readers:</strong> multi-chapter reading experience built for the content, not forced into a generic layout.</span>
             </li>
             <li class="flex gap-3">
-              <span class="text-accent-red font-mono">→</span>
-              <span><strong class="text-white">Audio-visual platform features:</strong> media and chapter content organized so visitors find what they need fast.</span>
+              <span class="text-day-accent dark:text-night-accent font-mono">→</span>
+              <span><strong class="text-day-primary dark:text-night-primary">Audio-visual platform features:</strong> media and chapter content organized so visitors find what they need fast.</span>
             </li>
             <li class="flex gap-3">
-              <span class="text-accent-red font-mono">→</span>
-              <span><strong class="text-white">Responsive typography &amp; fast loads:</strong> clean, lightweight custom code — no plugin soup slowing the site down.</span>
+              <span class="text-day-accent dark:text-night-accent font-mono">→</span>
+              <span><strong class="text-day-primary dark:text-night-primary">Responsive typography &amp; fast loads:</strong> clean, lightweight custom code — no plugin soup slowing the site down.</span>
             </li>
           </ul>
 
-          <a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="group mt-2 inline-flex items-center gap-2 font-display font-bold text-sm tracking-widest uppercase text-white border-b-2 border-accent-red pb-1 w-fit hover:text-accent-red transition-colors">
+          <a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="group mt-2 inline-flex items-center gap-2 font-display font-bold text-sm tracking-widest uppercase text-day-primary dark:text-night-primary border-b-2 border-day-accent dark:border-night-accent pb-1 w-fit hover:text-day-accent dark:hover:text-night-accent transition-colors">
             SEE THE LIVE SITE 
             <span class="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">↗</span>
           </a>
@@ -701,18 +701,18 @@
       <!-- Secondary: client quote -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mt-8 lg:mt-12 items-start reveal-item">
         <div class="lg:col-span-5 lg:col-start-8 border border-gray-800 p-8 bg-[#0A0B0F]">
-          <div class="text-accent-red tracking-widest mb-4">★★★★★</div>
+          <div class="text-day-accent dark:text-night-accent tracking-widest mb-4">★★★★★</div>
           <p class="font-sans text-base text-gray-200 leading-relaxed italic">
             "Moinuddin engineered a calm, distraction-free multi-chapter digital library and audio-visual platform on WordPress. The custom sacred text readers, responsive typography, and fast page load speeds exceeded our expectations."
           </p>
-          <p class="font-mono text-[10px] text-gray-500 tracking-widest mt-6">— SARDAR DURRANI, CHAPLAIN HAMBURGER</p>
+          <p class="font-mono text-[10px] text-gray-500 tracking-widest mt-6">— CHAPLAIN HAMBURGER PROJECT</p>
         </div>
         <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 flex flex-col justify-center gap-4">
-          <h3 class="font-display font-bold uppercase leading-tight text-xl md:text-2xl text-white">
+          <h3 class="font-display font-bold uppercase leading-tight text-xl md:text-2xl text-day-primary dark:text-night-primary">
             CUSTOM FUNCTIONALITY, NOT A THEME TWEAK.
           </h3>
-          <p class="font-sans text-gray-300 leading-relaxed">
-            The Chaplain Hamburger build is what custom WordPress plugin development is for: a feature that does not exist in the plugin directory, built cleanly into your own site. The same approach powers booking flows, directories, calculators and integrations for small businesses — see more live work on the <a href="projects.html" class="text-white underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">projects page</a>, including the Durrani Law Firm website and the RentGlob rental platform.
+          <p class="font-sans text-day-secondary dark:text-night-secondary leading-relaxed">
+            The Chaplain Hamburger build is what custom WordPress plugin development is for: a feature that does not exist in the plugin directory, built cleanly into your own site. The same approach powers booking flows, directories, calculators and integrations for small businesses — see more live work on the <a href="projects.html" class="text-day-primary dark:text-night-primary underline decoration-day-accent dark:decoration-night-accent underline-offset-4 hover:text-day-accent dark:hover:text-night-accent transition-colors">projects page</a>, including the Durrani Law Firm website and the RentGlob rental platform.
           </p>
         </div>
       </div>
@@ -720,35 +720,35 @@
 
     <!-- 3. THE PLUGIN PROBLEM -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           03 // WHY OFF-THE-SHELF PLUGINS FAIL
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">DIAGNOSIS</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">DIAGNOSIS</span>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Card 1 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item">
-          <div class="font-mono text-accent-red text-xs mb-6">ERR_01</div>
-          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">PLUGIN SOUP THAT BREAKS YOUR SITE</h3>
+        <div class="border border-gray-800 p-8 hover:border-day-accent/50 dark:hover:border-night-accent/50 transition-colors group bg-[#0A0B0F] reveal-item">
+          <div class="font-mono text-day-accent dark:text-night-accent text-xs mb-6">ERR_01</div>
+          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">PLUGIN SOUP THAT BREAKS YOUR SITE</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
             Stacking five generic plugins for one job means conflicts, slow pages — and one update that breaks everything. Each plugin adds code you did not ask for and risk you did not need.
           </p>
         </div>
         <!-- Card 2 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 100ms">
-          <div class="font-mono text-accent-red text-xs mb-6">ERR_02</div>
-          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">FEATURES THAT ALMOST FIT</h3>
+        <div class="border border-gray-800 p-8 hover:border-day-accent/50 dark:hover:border-night-accent/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 100ms">
+          <div class="font-mono text-day-accent dark:text-night-accent text-xs mb-6">ERR_02</div>
+          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">FEATURES THAT ALMOST FIT</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
             Off-the-shelf plugins force your business into someone else's workflow — with features you pay for and never use, and the one feature you actually need locked behind a premium plan.
           </p>
         </div>
         <!-- Card 3 -->
-        <div class="border border-gray-800 p-8 hover:border-accent-red/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 200ms">
-          <div class="font-mono text-accent-red text-xs mb-6">ERR_03</div>
-          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-accent-red transition-colors">NO ONE TO CALL WHEN IT BREAKS</h3>
+        <div class="border border-gray-800 p-8 hover:border-day-accent/50 dark:hover:border-night-accent/50 transition-colors group bg-[#0A0B0F] reveal-item" style="transition-delay: 200ms">
+          <div class="font-mono text-day-accent dark:text-night-accent text-xs mb-6">ERR_03</div>
+          <h3 class="font-display font-bold text-xl uppercase leading-tight mb-4 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">NO ONE TO CALL WHEN IT BREAKS</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">
             A plugin built by a stranger, with no documentation and no maintenance — every WordPress update becomes a gamble. And when it breaks, the support ticket goes nowhere.
           </p>
@@ -758,48 +758,48 @@
 
     <!-- 4. WHAT A CUSTOM PLUGIN INCLUDES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           04 // WHAT A CUSTOM PLUGIN INCLUDES
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">EVERY BUILD</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">EVERY BUILD</span>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-gray-800 border border-gray-800">
         <!-- Item 1 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">01</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">01</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Purpose-Built, Nothing Extra</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">One plugin that does exactly your job — no bloat, no upsell screens, no features you will never use.</p>
         </div>
         <!-- Item 2 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">02</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">02</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Clean, Documented Code</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">WordPress coding standards, clear documentation, and code you fully own — any developer can pick it up later.</p>
         </div>
         <!-- Item 3 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">03</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">03</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Integrations That Just Work</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Payment gateways, booking calendars, Google Maps, email and CRM tools connected to your site — without duct tape.</p>
         </div>
         <!-- Item 4 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">04</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">04</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Custom Post Types &amp; Fields</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Directories, listings, libraries and catalogues structured around your content — easy to manage from the dashboard.</p>
         </div>
         <!-- Item 5 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">05</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">05</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">WooCommerce &amp; E-commerce Tweaks</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Custom checkout fields, product options and store features that WooCommerce does not offer out of the box.</p>
         </div>
         <!-- Item 6 -->
         <div class="bg-[#08090C] p-8 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
-          <div class="font-mono text-sm tracking-widest text-accent-red mb-4">06</div>
+          <div class="font-mono text-sm tracking-widest text-day-accent dark:text-night-accent mb-4">06</div>
           <h3 class="font-display font-bold text-lg uppercase mb-3 text-white">Speed, Security &amp; Updates</h3>
           <p class="font-sans text-sm text-gray-400 leading-relaxed">Lightweight code, security-first practices, and compatibility checks with every WordPress update — so updates stop being scary.</p>
         </div>
@@ -808,82 +808,82 @@
 
     <!-- 5. THE PROCESS -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           05 // HOW WE WORK — 4 STEPS
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">AUDIT → DESIGN → LAUNCH → LOCAL SEO</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">AUDIT → DESIGN → LAUNCH → LOCAL SEO</span>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="border-t-2 border-accent-red pt-6 reveal-item">
-          <div class="font-mono text-[11px] tracking-widest text-accent-red mb-3">STEP 01</div>
-          <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">AUDIT</h3>
-          <p class="font-sans text-sm text-gray-400 leading-relaxed">I review your site, your current plugins and the exact job to be done — then tell you honestly whether you need a custom plugin, a configuration fix, or nothing at all. The audit is free.</p>
+        <div class="border-t-2 border-day-accent dark:border-night-accent pt-6 reveal-item">
+          <div class="font-mono text-[11px] tracking-widest text-day-accent dark:text-night-accent mb-3">STEP 01</div>
+          <h3 class="font-display font-bold text-xl uppercase mb-3 text-day-primary dark:text-night-primary">AUDIT</h3>
+          <p class="font-sans text-sm text-day-secondary dark:text-night-secondary leading-relaxed">I review your site, your current plugins and the exact job to be done — then tell you honestly whether you need a custom plugin, a configuration fix, or nothing at all. The audit is free.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 100ms">
-          <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 02</div>
-          <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">DESIGN</h3>
-          <p class="font-sans text-sm text-gray-400 leading-relaxed">A clear scope: what the plugin will do, what it will not do, and how it fits your theme and other plugins — agreed before any code is written.</p>
+        <div class="border-t-2 border-day-border dark:border-gray-700 pt-6 reveal-item" style="transition-delay: 100ms">
+          <div class="font-mono text-[11px] tracking-widest text-day-secondary dark:text-night-secondary mb-3">STEP 02</div>
+          <h3 class="font-display font-bold text-xl uppercase mb-3 text-day-primary dark:text-night-primary">DESIGN</h3>
+          <p class="font-sans text-sm text-day-secondary dark:text-night-secondary leading-relaxed">A clear scope: what the plugin will do, what it will not do, and how it fits your theme and other plugins — agreed before any code is written.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 200ms">
-          <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 03</div>
-          <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">LAUNCH</h3>
-          <p class="font-sans text-sm text-gray-400 leading-relaxed">Built and tested on a staging copy of your site, then installed live with a rollback plan. You keep 100% of the code.</p>
+        <div class="border-t-2 border-day-border dark:border-gray-700 pt-6 reveal-item" style="transition-delay: 200ms">
+          <div class="font-mono text-[11px] tracking-widest text-day-secondary dark:text-night-secondary mb-3">STEP 03</div>
+          <h3 class="font-display font-bold text-xl uppercase mb-3 text-day-primary dark:text-night-primary">LAUNCH</h3>
+          <p class="font-sans text-sm text-day-secondary dark:text-night-secondary leading-relaxed">Built and tested on a staging copy of your site, then installed live with a rollback plan. You keep 100% of the code.</p>
         </div>
-        <div class="border-t-2 border-gray-700 pt-6 reveal-item" style="transition-delay: 300ms">
-          <div class="font-mono text-[11px] tracking-widest text-gray-500 mb-3">STEP 04</div>
-          <h3 class="font-display font-bold text-xl uppercase mb-3 text-white">SUPPORT &amp; LOCAL SEO</h3>
-          <p class="font-sans text-sm text-gray-400 leading-relaxed">Compatibility checks with every WordPress update, plus search-friendly output — clean URLs and schema-ready markup — so new features never cost you rankings.</p>
+        <div class="border-t-2 border-day-border dark:border-gray-700 pt-6 reveal-item" style="transition-delay: 300ms">
+          <div class="font-mono text-[11px] tracking-widest text-day-secondary dark:text-night-secondary mb-3">STEP 04</div>
+          <h3 class="font-display font-bold text-xl uppercase mb-3 text-day-primary dark:text-night-primary">SUPPORT &amp; LOCAL SEO</h3>
+          <p class="font-sans text-sm text-day-secondary dark:text-night-secondary leading-relaxed">Compatibility checks with every WordPress update, plus search-friendly output — clean URLs and schema-ready markup — so new features never cost you rankings.</p>
         </div>
       </div>
     </section>
 
     <!-- 6. COMPARISON TABLE -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           06 // MOINWEB vs. TRADITIONAL WORDPRESS AGENCY
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">THE DIFFERENCE</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">THE DIFFERENCE</span>
       </div>
 
-      <div class="overflow-x-auto border border-gray-800 reveal-item">
+      <div class="overflow-x-auto border border-day-border dark:border-gray-800 reveal-item">
         <table class="w-full text-left border-collapse min-w-[640px]">
           <thead>
-            <tr class="border-b border-gray-800 bg-[#0A0B0F]">
+            <tr class="border-b border-day-border dark:border-gray-800 bg-[#0A0B0F]">
               <th class="p-5 font-display font-bold uppercase text-sm text-gray-400 w-1/3">FEATURE</th>
-              <th class="p-5 font-display font-bold uppercase text-sm text-accent-red border-l border-r border-gray-800 w-1/3">MOINWEB</th>
+              <th class="p-5 font-display font-bold uppercase text-sm text-day-accent dark:text-night-accent border-l border-r border-day-border dark:border-gray-800 w-1/3">MOINWEB</th>
               <th class="p-5 font-display font-bold uppercase text-sm text-gray-400 w-1/3">TRADITIONAL AGENCY</th>
             </tr>
           </thead>
           <tbody class="font-sans text-sm">
-            <tr class="border-b border-gray-800">
-              <td class="p-5 text-gray-400">Typical Investment</td>
-              <td class="p-5 text-white font-bold border-l border-r border-gray-800 bg-accent-red/5">$200–$700 one-time (small projects) or $25/hr for smaller fixes</td>
-              <td class="p-5 text-gray-400">Large retainers or enterprise hourly rates</td>
+            <tr class="border-b border-day-border dark:border-gray-800">
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Typical Investment</td>
+              <td class="p-5 text-day-primary dark:text-night-primary font-bold border-l border-r border-day-border dark:border-gray-800 bg-day-accent/10 dark:bg-night-accent/5">$200–$700 one-time (small projects) or $25/hr for smaller fixes</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Large retainers or enterprise hourly rates</td>
             </tr>
-            <tr class="border-b border-gray-800">
-              <td class="p-5 text-gray-400">Who Builds It</td>
-              <td class="p-5 text-white font-bold border-l border-r border-gray-800 bg-accent-red/5">Directly with the developer — no handoffs</td>
-              <td class="p-5 text-gray-400">Passed between sales, PMs and juniors</td>
+            <tr class="border-b border-day-border dark:border-gray-800">
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Who Builds It</td>
+              <td class="p-5 text-day-primary dark:text-night-primary font-bold border-l border-r border-day-border dark:border-gray-800 bg-day-accent/10 dark:bg-night-accent/5">Directly with the developer — no handoffs</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Passed between sales, PMs and juniors</td>
             </tr>
-            <tr class="border-b border-gray-800">
-              <td class="p-5 text-gray-400">Code Ownership</td>
-              <td class="p-5 text-white font-bold border-l border-r border-gray-800 bg-accent-red/5">100% yours, documented</td>
-              <td class="p-5 text-gray-400">Often tied to the agency's maintenance contract</td>
+            <tr class="border-b border-day-border dark:border-gray-800">
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Code Ownership</td>
+              <td class="p-5 text-day-primary dark:text-night-primary font-bold border-l border-r border-day-border dark:border-gray-800 bg-day-accent/10 dark:bg-night-accent/5">100% yours, documented</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Often tied to the agency's maintenance contract</td>
             </tr>
-            <tr class="border-b border-gray-800">
-              <td class="p-5 text-gray-400">Scope</td>
-              <td class="p-5 text-white font-bold border-l border-r border-gray-800 bg-accent-red/5">One plugin, one job, no bloat</td>
-              <td class="p-5 text-gray-400">Off-the-shelf bundles with features you never use</td>
+            <tr class="border-b border-day-border dark:border-gray-800">
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Scope</td>
+              <td class="p-5 text-day-primary dark:text-night-primary font-bold border-l border-r border-day-border dark:border-gray-800 bg-day-accent/10 dark:bg-night-accent/5">One plugin, one job, no bloat</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Off-the-shelf bundles with features you never use</td>
             </tr>
             <tr>
-              <td class="p-5 text-gray-400">Support</td>
-              <td class="p-5 text-white font-bold border-l border-r border-gray-800 bg-accent-red/5">Direct contact for fixes and updates</td>
-              <td class="p-5 text-gray-400">Ticket queues and waiting lists</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Support</td>
+              <td class="p-5 text-day-primary dark:text-night-primary font-bold border-l border-r border-day-border dark:border-gray-800 bg-day-accent/10 dark:bg-night-accent/5">Direct contact for fixes and updates</td>
+              <td class="p-5 text-day-secondary dark:text-night-secondary">Ticket queues and waiting lists</td>
             </tr>
           </tbody>
         </table>
@@ -892,38 +892,38 @@
 
     <!-- 7. CLIENT REVIEWS -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           07 // WHAT CLIENTS SAY
         </h2>
-        <a href="recommendations.html" class="font-mono text-[10px] tracking-widest text-gray-400 hover:text-accent-red transition-colors uppercase">ALL REVIEWS &amp; ENDORSEMENTS →</a>
+        <a href="recommendations.html" class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hover:text-day-accent dark:hover:text-night-accent transition-colors uppercase">ALL REVIEWS &amp; ENDORSEMENTS →</a>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <!-- Review 1 -->
-        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between reveal-item">
+        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-day-accent/50 dark:hover:border-night-accent/50 transition-colors flex flex-col justify-between reveal-item">
           <div>
-            <div class="text-accent-red tracking-widest mb-6">★★★★★</div>
+            <div class="text-day-accent dark:text-night-accent tracking-widest mb-6">★★★★★</div>
             <p class="font-sans text-base md:text-lg text-gray-200 leading-relaxed italic">
               "Moinuddin engineered a calm, distraction-free multi-chapter digital library and audio-visual platform on WordPress. The custom sacred text readers, responsive typography, and fast page load speeds exceeded our expectations."
             </p>
           </div>
           <div class="flex items-center justify-between mt-8 pt-6 border-t border-gray-800">
             <div class="flex items-center gap-4">
-              <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-display font-bold text-white">S</div>
+              <div class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center font-display font-bold text-white">CH</div>
               <div>
-                <p class="font-display font-bold text-white text-sm uppercase">Sardar Durrani</p>
+                <p class="font-display font-bold text-white text-sm uppercase">Chaplain Hamburger Project</p>
                 <p class="font-mono text-[10px] text-gray-500 tracking-widest">5-STAR CLIENT REVIEW • CHAPLAIN HAMBURGER</p>
               </div>
             </div>
-            <a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="font-mono text-[10px] text-gray-500 hover:text-accent-red transition-colors">LIVE PROJECT ↗</a>
+            <a href="https://chaplainhamburger.com/" target="_blank" rel="noopener" class="font-mono text-[10px] text-gray-500 hover:text-day-accent dark:hover:text-night-accent transition-colors">LIVE PROJECT ↗</a>
           </div>
         </div>
         <!-- Review 2 -->
-        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-accent-red/50 transition-colors flex flex-col justify-between reveal-item" style="transition-delay: 120ms">
+        <div class="border border-gray-800 p-8 bg-[#0A0B0F] hover:border-day-accent/50 dark:hover:border-night-accent/50 transition-colors flex flex-col justify-between reveal-item" style="transition-delay: 120ms">
           <div>
-            <div class="text-accent-red tracking-widest mb-6">★★★★★</div>
+            <div class="text-day-accent dark:text-night-accent tracking-widest mb-6">★★★★★</div>
             <p class="font-sans text-base md:text-lg text-gray-200 leading-relaxed italic">
               "Very professional and always ready to go the extra mile. He takes time to understand the project and delivers exceptional work. His web design skills and eye for detail are excellent, and communication is always smooth and clear."
             </p>
@@ -936,7 +936,7 @@
                 <p class="font-mono text-[10px] text-gray-500 tracking-widest">5-STAR REVIEW • LINKEDIN</p>
               </div>
             </div>
-            <a href="https://www.linkedin.com/in/gyasi-ampofo-michael-2b88a68/" target="_blank" rel="noopener" class="font-mono text-[10px] text-gray-500 hover:text-accent-red transition-colors">SOURCE ↗</a>
+            <a href="https://www.linkedin.com/in/gyasi-ampofo-michael-2b88a68/" target="_blank" rel="noopener" class="font-mono text-[10px] text-gray-500 hover:text-day-accent dark:hover:text-night-accent transition-colors">SOURCE ↗</a>
           </div>
         </div>
       </div>
@@ -944,15 +944,15 @@
 
     <!-- 8. PACKAGES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           08 // PACKAGES &amp; PRICING
         </h2>
-        <span class="font-mono text-[10px] tracking-widest text-gray-500 hidden md:block">FIXED PRICE • NO HIDDEN FEES</span>
+        <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary hidden md:block">FIXED PRICE • NO HIDDEN FEES</span>
       </div>
 
-      <p class="font-sans text-gray-300 leading-relaxed max-w-3xl mb-10 reveal-item">
+      <p class="font-sans text-day-secondary dark:text-night-secondary leading-relaxed max-w-3xl mb-10 reveal-item">
         Every project starts with a free audit and a written quote with a clear scope — no hourly surprises. Smaller fixes are billed at $25/hour. Every plugin ships with documentation and post-launch fix support, and ongoing plugin care — WordPress updates, compatibility checks and small improvements — is available as a monthly option; ask for a quote.
       </p>
 
@@ -963,28 +963,28 @@
           <div class="font-display font-black text-4xl text-white mb-2">$200–$350</div>
           <p class="font-sans text-sm text-gray-400 mb-8">For one focused fix or feature on your existing WordPress site.</p>
           <ul class="space-y-3 font-sans text-sm text-gray-300 mb-10 flex-grow">
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> One plugin fix or small custom feature</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Compatibility check with your theme &amp; plugins</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Tested on staging before going live</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Documentation + handover</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> 100% code ownership</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> One plugin fix or small custom feature</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Compatibility check with your theme &amp; plugins</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Tested on staging before going live</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Documentation + handover</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> 100% code ownership</li>
           </ul>
-          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">START A PLUGIN FIX →</a>
+          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-day-accent dark:hover:border-night-accent hover:text-day-accent dark:hover:text-night-accent transition-colors">START A PLUGIN FIX →</a>
         </div>
         <!-- Tier 2 (Featured) -->
-        <div class="border border-accent-red p-8 flex flex-col bg-[#0F1016] relative reveal-item" style="transition-delay: 100ms">
-          <div class="absolute -top-3 left-8 bg-accent-red text-white font-mono text-[10px] tracking-widest px-3 py-1 uppercase">RECOMMENDED</div>
-          <div class="font-mono text-[11px] tracking-widest text-accent-red mb-4">CUSTOM PLUGIN BUILD</div>
+        <div class="border border-day-accent dark:border-night-accent p-8 flex flex-col bg-[#0F1016] relative reveal-item" style="transition-delay: 100ms">
+          <div class="absolute -top-3 left-8 bg-day-accent dark:bg-night-accent text-white font-mono text-[10px] tracking-widest px-3 py-1 uppercase">RECOMMENDED</div>
+          <div class="font-mono text-[11px] tracking-widest text-day-accent dark:text-night-accent mb-4">CUSTOM PLUGIN BUILD</div>
           <div class="font-display font-black text-4xl text-white mb-2">$350–$550</div>
           <p class="font-sans text-sm text-gray-400 mb-8">A purpose-built plugin for your exact workflow.</p>
           <ul class="space-y-3 font-sans text-sm text-gray-300 mb-10 flex-grow">
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Custom plugin built from scratch</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Admin settings your team can use</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Payment, booking, Maps or CRM integration</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Speed &amp; security review</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Post-launch fix support included</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Custom plugin built from scratch</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Admin settings your team can use</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Payment, booking, Maps or CRM integration</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Speed &amp; security review</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Post-launch fix support included</li>
           </ul>
-          <a href="contact.html" class="block text-center bg-accent-red text-white font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-white hover:text-black transition-colors">BUILD MY PLUGIN →</a>
+          <a href="contact.html" class="block text-center bg-day-accent dark:bg-night-accent text-white font-display font-bold text-sm tracking-wider px-6 py-4 uppercase hover:bg-white hover:text-black transition-colors">BUILD MY PLUGIN →</a>
         </div>
         <!-- Tier 3 -->
         <div class="border border-gray-800 p-8 flex flex-col bg-[#08090C] hover:border-gray-600 transition-colors reveal-item" style="transition-delay: 200ms">
@@ -992,12 +992,12 @@
           <div class="font-display font-black text-4xl text-white mb-2">CUSTOM QUOTE</div>
           <p class="font-sans text-sm text-gray-400 mb-8">For sites that need ongoing plugin care.</p>
           <ul class="space-y-3 font-sans text-sm text-gray-300 mb-10 flex-grow">
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Everything in Custom Plugin Build</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Ongoing updates &amp; compatibility checks</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Monthly small fixes &amp; improvements</li>
-            <li class="flex gap-3"><span class="text-accent-red">✓</span> Priority response</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Everything in Custom Plugin Build</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Ongoing updates &amp; compatibility checks</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Monthly small fixes &amp; improvements</li>
+            <li class="flex gap-3"><span class="text-day-accent dark:text-night-accent">✓</span> Priority response</li>
           </ul>
-          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-accent-red hover:text-accent-red transition-colors">REQUEST CUSTOM PROPOSAL →</a>
+          <a href="contact.html" class="block text-center border border-gray-600 font-display font-bold text-sm tracking-wider px-6 py-4 uppercase text-white hover:border-day-accent dark:hover:border-night-accent hover:text-day-accent dark:hover:text-night-accent transition-colors">REQUEST CUSTOM PROPOSAL →</a>
         </div>
       </div>
     </section>
@@ -1007,7 +1007,7 @@
       <div class="px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto">
         <div class="flex flex-col items-center text-center border-b border-day-border dark:border-night-border pb-4 mb-10 md:mb-14 reveal-item">
           <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-primary dark:text-night-primary uppercase flex items-center gap-3">
-            <span class="w-8 h-[1px] bg-accent-red"></span>
+            <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
             09 // FREQUENTLY ASKED QUESTIONS
           </h2>
           <span class="font-mono text-[10px] tracking-widest text-day-secondary dark:text-night-secondary mt-3">STRAIGHT ANSWERS</span>
@@ -1017,37 +1017,37 @@
         <details class="border border-day-border dark:border-night-border bg-day-surface dark:bg-night-surface group reveal-item">
           <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-day-primary dark:text-night-primary list-none flex justify-between items-center gap-4">
             How much does custom WordPress plugin development cost?
-            <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+            <span class="text-day-accent dark:text-night-accent text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">Small projects typically range from $200 to $700, depending on scope. Smaller fixes are billed at $25/hour. You get a written quote with a clear scope before any work starts — and a free audit first if you are not sure a custom plugin is what you need.</p>
         </details>
         <details class="border border-day-border dark:border-night-border bg-day-surface dark:bg-night-surface group reveal-item" style="transition-delay: 80ms">
           <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-day-primary dark:text-night-primary list-none flex justify-between items-center gap-4">
             What can a custom plugin do that a ready-made plugin cannot?
-            <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+            <span class="text-day-accent dark:text-night-accent text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">Exactly your job and nothing else: custom booking flows, directories, calculators, integrations with your payment or CRM tools, and features shaped around your content — without the bloat, conflicts and upsell screens of generic plugins.</p>
         </details>
         <details class="border border-day-border dark:border-night-border bg-day-surface dark:bg-night-surface group reveal-item" style="transition-delay: 160ms">
           <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-day-primary dark:text-night-primary list-none flex justify-between items-center gap-4">
             Will a custom plugin slow down my website?
-            <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+            <span class="text-day-accent dark:text-night-accent text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">A purpose-built plugin is usually lighter than stacking several generic ones. I write clean, lightweight code and test speed before launch. Every plugin is also built search-friendly, so it will not cost you rankings.</p>
         </details>
         <details class="border border-day-border dark:border-night-border bg-day-surface dark:bg-night-surface group reveal-item" style="transition-delay: 240ms">
           <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-day-primary dark:text-night-primary list-none flex justify-between items-center gap-4">
             Who owns the plugin code?
-            <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+            <span class="text-day-accent dark:text-night-accent text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">You do — 100%. The code is documented and handed over with your site. No licence lock-in, no monthly fee to keep using your own plugin.</p>
         </details>
         <details class="border border-day-border dark:border-night-border bg-day-surface dark:bg-night-surface group reveal-item" style="transition-delay: 320ms">
           <summary class="p-6 cursor-pointer font-display font-bold text-base md:text-lg text-day-primary dark:text-night-primary list-none flex justify-between items-center gap-4">
             Do you also build WordPress websites?
-            <span class="text-accent-red text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+            <span class="text-day-accent dark:text-night-accent text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">Yes — I am a WordPress website development company of one: I build complete WordPress websites for small businesses, and custom plugins when a site needs something WordPress cannot do out of the box. See my <a href="small-business-web-design.html" class="text-day-primary dark:text-night-primary underline decoration-accent-red underline-offset-4 hover:text-accent-red transition-colors">small business web design services</a>. Unlike a big WordPress website development agency, you work directly with the developer — no handoffs, no ticket queues.</p>
+          <p class="px-6 pb-6 font-sans text-sm md:text-base text-day-secondary dark:text-night-secondary leading-relaxed">Yes — I am a WordPress website development company of one: I build complete WordPress websites for small businesses, and custom plugins when a site needs something WordPress cannot do out of the box. See my <a href="small-business-web-design.html" class="text-day-primary dark:text-night-primary underline decoration-day-accent dark:decoration-night-accent underline-offset-4 hover:text-day-accent dark:hover:text-night-accent transition-colors">small business web design services</a>. Unlike a big WordPress website development agency, you work directly with the developer — no handoffs, no ticket queues.</p>
         </details>
       </div>
       </div>
@@ -1055,31 +1055,31 @@
 
     <!-- 10. RELATED GUIDES & SERVICES -->
     <section class="relative z-10 px-4 sm:px-6 lg:px-12 max-w-[1500px] mx-auto mt-24 md:mt-36">
-      <div class="flex items-end justify-between border-b border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
-        <h2 class="font-mono text-[11px] tracking-[0.25em] text-gray-400 uppercase flex items-center gap-3">
-          <span class="w-8 h-[1px] bg-accent-red"></span>
+      <div class="flex items-end justify-between border-b border-day-border dark:border-gray-800 pb-4 mb-10 md:mb-14 reveal-item">
+        <h2 class="font-mono text-[11px] tracking-[0.25em] text-day-secondary dark:text-night-secondary uppercase flex items-center gap-3">
+          <span class="w-8 h-[1px] bg-day-accent dark:bg-night-accent"></span>
           10 // RELATED GUIDES &amp; SERVICES
         </h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-gray-800 border border-gray-800">
         <a href="small-business-web-design.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item">
-          <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">SERVICE</span>
-          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Small Business Web Design Services →</h3>
+          <span class="font-mono text-[10px] tracking-widest text-day-accent dark:text-night-accent uppercase">SERVICE</span>
+          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">Small Business Web Design Services →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">Fast WordPress websites and Local SEO for small businesses — from $200–$700, with 100% ownership.</p>
         </a>
         <a href="blog/hire-freelance-website-designer.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 80ms">
-          <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">GUIDE</span>
-          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">How to Hire a Freelance Website Designer →</h3>
+          <span class="font-mono text-[10px] tracking-widest text-day-accent dark:text-night-accent uppercase">GUIDE</span>
+          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">How to Hire a Freelance Website Designer →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">What to check before you hire — portfolio, ownership, pricing and red flags.</p>
         </a>
         <a href="blog/freelance-website-designer-prices.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 160ms">
-          <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">GUIDE</span>
-          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Freelance Website Designer Prices (2026) →</h3>
+          <span class="font-mono text-[10px] tracking-widest text-day-accent dark:text-night-accent uppercase">GUIDE</span>
+          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">Freelance Website Designer Prices (2026) →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">What custom WordPress development actually costs — and what the price includes.</p>
         </a>
         <a href="law-firm-web-design.html" class="bg-[#08090C] p-6 group hover:bg-[#0F1016] transition-colors reveal-item" style="transition-delay: 240ms">
-          <span class="font-mono text-[10px] tracking-widest text-accent-red uppercase">SERVICE</span>
-          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-accent-red transition-colors">Law Firm Web Design →</h3>
+          <span class="font-mono text-[10px] tracking-widest text-day-accent dark:text-night-accent uppercase">SERVICE</span>
+          <h3 class="font-display font-bold text-lg uppercase mt-2 text-white group-hover:text-day-accent dark:group-hover:text-night-accent transition-colors">Law Firm Web Design →</h3>
           <p class="font-sans text-sm text-gray-400 mt-2">Practice-area websites for law firms — the Durrani Law Firm case study.</p>
         </a>
       </div>
