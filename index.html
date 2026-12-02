@@ -387,7 +387,7 @@
     <div class="relative z-10 my-auto py-8 md:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 
       <!-- Left Hero Content -->
-      <div class="lg:col-span-8 z-20" data-aos="fade-right" data-aos-anchor-placement="top-bottom">
+      <div class="lg:col-span-8 z-20">
 
         <div class="inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-widest text-day-accent dark:text-night-accent mb-6">
           <span>00 / HOME</span>
@@ -432,7 +432,7 @@
       </div>
 
       <!-- Right Hero Portrait -->
-      <div class="lg:col-span-4 relative z-10 mt-4 lg:mt-0" data-aos="fade-left" data-aos-anchor-placement="top-bottom">
+      <div class="lg:col-span-4 relative z-10 mt-4 lg:mt-0">
         <div class="relative max-w-xs sm:max-w-sm mx-auto lg:ml-auto group cursor-view">
 
           <div class="absolute -left-6 bottom-8 z-30 rotate-[-90deg] origin-bottom-left font-mono text-xs font-bold tracking-[0.3em] uppercase text-day-primary dark:text-night-primary mix-blend-difference pointer-events-none">
@@ -810,6 +810,34 @@
   <!--End of Tawk.to Script-->
 
   <script>
+  /* BFCACHE SAFETY (hero/back-nav fix, 2 Dec 2026): the page-transition
+     overlay is shown by removing 'translate-y-full' on link click and the
+     page then navigates. On Back/Forward the browser restores this page
+     from cache WITHOUT firing DOMContentLoaded, so the overlay stayed
+     covering the page (black screen). Reset it on every pageshow. */
+  window.addEventListener('pageshow', () => {
+    const overlay = document.getElementById('page-transition');
+    if (overlay) overlay.classList.add('translate-y-full');
+  });
+
+  /* Defensive: if the intro was already completed, make sure a cached
+     snapshot taken mid-exit cannot leave the loader visible on Back. */
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted) return;
+    let introSeen = false;
+    try { introSeen = sessionStorage.getItem('moinwebIntroSeen') === 'true'; } catch (e) {}
+    if (!introSeen) return;
+    const loaderEl = document.getElementById('loader');
+    const wrapperEl = document.getElementById('composition-wrapper');
+    if (loaderEl) { loaderEl.style.display = 'none'; loaderEl.setAttribute('aria-hidden', 'true'); }
+    if (wrapperEl) {
+      document.body.classList.remove('moinweb-intro-active');
+      document.body.style.overflow = '';
+      wrapperEl.classList.remove('opacity-0', 'moinweb-home-hidden');
+      wrapperEl.classList.add('moinweb-home-visible');
+    }
+  });
+
     document.addEventListener('DOMContentLoaded', () => {
 
       /* 0. INITIALIZE AOS */

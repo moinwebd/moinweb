@@ -605,9 +605,9 @@
 
         <!-- Massive Typography -->
         <h2 class="font-display font-black uppercase leading-[0.85] tracking-tighter text-[clamp(3.5rem,11vw,9.5rem)] text-day-primary dark:text-night-primary select-none text-balance" aria-hidden="true">
-          <span class="block clip-reveal">WORDPRESS</span>
-          <span class="block text-transparent clip-reveal" style="-webkit-text-stroke: 1.5px #FF5C35; transition-delay: 120ms;">PLUGIN</span>
-          <span class="block clip-reveal" style="transition-delay: 240ms;">DEVELOPMENT<span class="text-day-accent dark:text-night-accent">.</span></span>
+          <span class="block">WORDPRESS</span>
+          <span class="block text-transparent" style="-webkit-text-stroke: 1.5px #FF5C35;">PLUGIN</span>
+          <span class="block">DEVELOPMENT<span class="text-day-accent dark:text-night-accent">.</span></span>
         </h2>
 
         <div class="w-full flex flex-col lg:flex-row justify-between items-start lg:items-end gap-10 mt-10 md:mt-14">
@@ -1158,6 +1158,16 @@
   </script>
   <!--End of Tawk.to Script-->
   <script>
+  /* BFCACHE SAFETY (hero/back-nav fix, 2 Dec 2026): the page-transition
+     overlay is shown by removing 'translate-y-full' on link click and the
+     page then navigates. On Back/Forward the browser restores this page
+     from cache WITHOUT firing DOMContentLoaded, so the overlay stayed
+     covering the page (black screen). Reset it on every pageshow. */
+  window.addEventListener('pageshow', () => {
+    const overlay = document.getElementById('page-transition');
+    if (overlay) overlay.classList.add('translate-y-full');
+  });
+
     document.addEventListener('DOMContentLoaded', () => {
 
       /* 1. DAY / NIGHT THEME SYSTEM */
@@ -1253,6 +1263,15 @@
       if (typeof IntersectionObserver === 'undefined') {
         revealItems.forEach(item => item.classList.add('revealed'));
       } else {
+        // Reveal above-the-fold items immediately on load, so the
+        // hero area is visible after load in both themes; the 1500ms
+        // pass below stays as a backup for anything missed.
+        revealItems.forEach(item => {
+          if (!item.classList.contains('revealed')) {
+            const rect = item.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) item.classList.add('revealed');
+          }
+        });
         setTimeout(() => {
           revealItems.forEach(item => {
             if (!item.classList.contains('revealed')) {

@@ -422,13 +422,13 @@
         <!-- SEO-Optimized H1 with Visual Display Styling Preserved -->
         <h1 class="font-bold tracking-tighter uppercase leading-[0.88] text-day-primary dark:text-night-primary select-none mb-8">
           <span class="sr-only">Freelance Web Design, WordPress Development, and Local SEO Services by MoinWeb — </span>
-          <span class="block text-6xl sm:text-8xl md:text-9xl font-black clip-reveal">
+          <span class="block text-6xl sm:text-8xl md:text-9xl font-black">
             WHAT
           </span>
-          <span class="block text-6xl sm:text-8xl md:text-9xl text-transparent [-webkit-text-stroke:1.5px_var(--primary)] pl-6 md:pl-16 clip-reveal">
+          <span class="block text-6xl sm:text-8xl md:text-9xl text-transparent [-webkit-text-stroke:1.5px_var(--primary)] pl-6 md:pl-16">
             I
           </span>
-          <span class="block text-5xl sm:text-7xl md:text-8xl font-serif italic text-day-secondary dark:text-night-secondary -mt-2 md:-mt-4 clip-reveal">
+          <span class="block text-5xl sm:text-7xl md:text-8xl font-serif italic text-day-secondary dark:text-night-secondary -mt-2 md:-mt-4">
             BUILD<span class="text-day-accent dark:text-night-accent font-sans not-italic">.</span>
           </span>
         </h1>
@@ -830,6 +830,16 @@
   <!--End of Tawk.to Script-->
 
   <script>
+  /* BFCACHE SAFETY (hero/back-nav fix, 2 Dec 2026): the page-transition
+     overlay is shown by removing 'translate-y-full' on link click and the
+     page then navigates. On Back/Forward the browser restores this page
+     from cache WITHOUT firing DOMContentLoaded, so the overlay stayed
+     covering the page (black screen). Reset it on every pageshow. */
+  window.addEventListener('pageshow', () => {
+    const overlay = document.getElementById('page-transition');
+    if (overlay) overlay.classList.add('translate-y-full');
+  });
+
     document.addEventListener('DOMContentLoaded', () => {
 
       /* -------------------------------------------------------------
