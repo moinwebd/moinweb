@@ -680,12 +680,16 @@
 
         <!-- Dynamic Form linked to Telegram Endpoint -->
         <form id="contact-form" action="https://moinuddin-contact.hey-mainuddin.workers.dev/" method="POST" class="max-w-lg mx-auto space-y-4 text-left font-mono text-sm pt-6 reveal-item" novalidate>
+          <label for="input-name" class="sr-only">Your name</label>
           <input type="text" id="input-name" name="name" placeholder="Your Name *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
+          <label for="input-email" class="sr-only">Email address</label>
           <input type="email" id="input-email" name="email" placeholder="Email Address *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
+          <label for="input-city" class="sr-only">City / service area</label>
           <input type="text" id="input-city" name="city" placeholder="City / Service Area *" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-primary dark:text-night-primary cursor-open">
           
+          <label for="input-business-type" class="sr-only">Business type</label>
           <select id="input-business-type" name="business_type" required class="w-full p-4 bg-day-bg dark:bg-night-bg border border-day-border dark:border-night-border focus:border-day-accent dark:focus:border-night-accent outline-none text-day-secondary dark:text-night-secondary cursor-open">
             <option value="" disabled selected>Business Type *</option>
             <option value="Residential Electrician">Residential Electrician</option>
@@ -979,6 +983,10 @@
           .then(async response => {
             submitBtn.disabled = false;
             submitText.textContent = originalText;
+            if (!response.ok) {
+              alert("Sorry, your request could not be sent right now. Please try again.");
+              return;
+            }
             contactForm.classList.add('hidden');
             formSuccessMessage.classList.remove('hidden');
           })
