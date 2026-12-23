@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -139,6 +139,7 @@
     .article-content li { font-size: 1.125rem; line-height: 1.6; margin-bottom: 0.5rem; }
     .article-content .callout { border-left: 3px solid var(--accent); padding: .75rem 1.25rem; margin-bottom: 1.5rem; background-color: var(--surface); }
   </style>
+  <link rel="stylesheet" href="../assets/css/refresh-v4.css">
 </head>
 <body class="min-h-screen bg-day-bg text-day-primary dark:bg-night-bg dark:text-night-primary">
 
@@ -383,7 +384,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const themeToggleBtn = document.getElementById('theme-toggle'), htmlElement = document.documentElement;
-      if ((localStorage.getItem('theme') || 'dark') === 'dark') htmlElement.classList.add('dark'); else htmlElement.classList.remove('dark');
+      if ((localStorage.getItem('theme') || 'light') === 'dark') htmlElement.classList.add('dark'); else htmlElement.classList.remove('dark');
       themeToggleBtn.addEventListener('click', () => { htmlElement.classList.toggle('dark'); localStorage.setItem('theme', htmlElement.classList.contains('dark') ? 'dark' : 'light'); });
       const menuToggleBtn = document.getElementById('menu-toggle'), menuText = document.getElementById('menu-text'), navOverlay = document.getElementById('nav-overlay');
       let isMenuOpen = false;

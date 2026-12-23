@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <script>document.documentElement.classList.add('js');</script>
   <meta charset="UTF-8">
@@ -376,6 +376,7 @@
     @media (prefers-reduced-motion: reduce) { .pin-pulse::after{animation:none} }
   </style>
   <noscript><style>.reveal-item{opacity:1 !important;transform:none !important;}.clip-reveal{clip-path:none !important;}</style></noscript>
+  <link rel="stylesheet" href="assets/css/refresh-v4.css">
 </head>
 <body class="min-h-screen selection:bg-day-accent selection:text-white dark:selection:bg-night-accent dark:selection:text-black">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -746,7 +747,7 @@
       const themeToggleBtn = document.getElementById('theme-toggle');
       const htmlElement = document.documentElement;
 
-      const savedTheme = localStorage.getItem('theme') || 'dark';
+      const savedTheme = localStorage.getItem('theme') || 'light';
       if (savedTheme === 'dark') {
         htmlElement.classList.add('dark');
       } else {

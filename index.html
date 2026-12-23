@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -305,6 +305,7 @@
   </style>
 
   <noscript><style>[data-aos]{opacity:1 !important;transform:none !important;}</style></noscript>
+  <link rel="stylesheet" href="assets/css/refresh-v4.css">
 </head>
 <body class="min-h-screen selection:bg-day-accent selection:text-white dark:selection:bg-night-accent dark:selection:text-black">
 
@@ -941,8 +942,8 @@
       const themeToggleBtn = document.getElementById('theme-toggle');
       const htmlElement = document.documentElement;
 
-      let savedTheme = 'dark';
-      try { savedTheme = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+      let savedTheme = 'light';
+      try { savedTheme = localStorage.getItem('theme') || 'light'; } catch (e) {}
       if (savedTheme === 'dark') {
         htmlElement.classList.add('dark');
       } else {
